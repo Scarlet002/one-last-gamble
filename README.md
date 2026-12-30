@@ -47,8 +47,6 @@
 | :---: | :---: |
 | ![SFML Gameplay](screenshots/SFML.png) | ![Console Mode](screenshots/Console.png) |
 
-*(Replace the filenames above with the actual files inside your `screenshots/` directory. If you have more images, just add another row to the table.)*
-
 ## 🏗️ Architecture & Engineering
 
 One Last Gamble is my first large C++ project and main learning playground for clean architecture and reliable tooling:
@@ -62,7 +60,7 @@ One Last Gamble is my first large C++ project and main learning playground for c
 
 | Category | Tools & Libraries |
 | :--- | :--- |
-| **Language** | C++23 (`std::jthread`, `std::atomic`, `std::mutex`, `std::filesystem`, RAII) |
+| **Language** | C++23 |
 | **Build & Packages** | CMake >= 3.20, Ninja, vcpkg (manifest mode) |
 | **Compiler & Analysis** | `clang-cl` (LLVM 18+), `clang-tidy`, `clang-format`, `clangd` |
 | **Libraries** | SFML 3, `nlohmann/json`, `Boost.StaticString` |
