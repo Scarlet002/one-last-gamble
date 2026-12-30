@@ -101,10 +101,10 @@ cmake --build build/x64-debug-ninja --parallel
 
 ## 🙏 Credits & Third-Party Notices
 
-- **[SFML](https://www.sfml-dev.org/)** (Simple and Fast Multimedia Library) — graphical windowing, rendering, and input handling (SFML 3).
-- **[JSON for Modern C++ (`nlohmann/json`)](https://github.com/nlohmann/json)** — JSON serialization and deserialization for game snapshots.
-- **[Boost](https://www.boost.org/)** (`Boost.StaticString`) — fixed-capacity string utilities used alongside standard C++23 containers.
-- **Jersey Font (Soft Type Project)** — Copyright 2023 The Soft Type Project Authors ([soft-type-jersey](https://github.com/scfried/soft-type-jersey)), distributed under the **SIL Open Font License, Version 1.1** (`assets/fonts/OFL.txt`).
+- **[SFML](https://www.sfml-dev.org/)** ([GitHub](https://github.com/SFML/SFML)) — graphical windowing, rendering, and input handling (SFML 3).
+- **[JSON for Modern C++ (`nlohmann/json`)](https://json.nlohmann.me/)** ([GitHub](https://github.com/nlohmann/json)) — JSON serialization and deserialization for game snapshots.
+- **[Boost](https://www.boost.org/)** ([GitHub](https://github.com/boostorg/boost) / [StaticString](https://github.com/boostorg/static_string)) — fixed-capacity string utilities (`Boost.StaticString`) used alongside standard C++23 containers.
+- **Jersey Font (Soft Type Project)** ([GitHub](https://github.com/scfried/soft-type-jersey)) — Copyright 2023 The Soft Type Project Authors, distributed under the **SIL Open Font License, Version 1.1** (`assets/fonts/OFL.txt`).
 
 ## 📄 License
 
