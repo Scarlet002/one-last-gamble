@@ -45,7 +45,7 @@
 
 | SFML Graphical UI | Console UI |
 | :---: | :---: |
-| ![SFML Gameplay](screenshots/sfml-gameplay.png) | ![Console Mode](screenshots/console-ui.png) |
+| ![SFML Gameplay](screenshots/SFML.png) | ![Console Mode](screenshots/Console.png) |
 
 *(Replace the filenames above with the actual files inside your `screenshots/` directory. If you have more images, just add another row to the table.)*
 
