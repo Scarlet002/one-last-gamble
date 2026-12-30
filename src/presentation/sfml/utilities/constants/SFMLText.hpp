@@ -5,7 +5,7 @@
 namespace SFMLText
 {
 // Window
-inline constexpr auto WINDOW_TITLE = std::string_view("Roulette");
+inline constexpr auto WINDOW_TITLE = std::string_view("One Last Gamble");
 
 // Panel labels
 inline constexpr auto LABEL_HP = std::string_view("HP:");

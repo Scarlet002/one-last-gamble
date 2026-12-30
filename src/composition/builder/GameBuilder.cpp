@@ -44,6 +44,7 @@
 #include "SFMLInitializer.h"
 #include "SFMLProvider.h"
 #include "SFMLRenderer.h"
+#include "SFMLText.hpp"
 #include "SFMLUI.h"
 #include "SaveGame.h"
 #include "Saw.h"
@@ -155,7 +156,7 @@ auto GameBuilder::BuildUIManager(ApplicationState& app, const DomainState& domai
     {
         const auto windowSize = sf::Vector2u(GameConfig::WINDOW_WIDTH, GameConfig::WINDOW_HEIGHT);
         const auto windowMode = sf::VideoMode(windowSize);
-        auto window = std::make_unique<sf::RenderWindow>(windowMode, "Roulette", sf::Style::Default);
+        auto window = std::make_unique<sf::RenderWindow>(windowMode, SFMLText::WINDOW_TITLE.data(), sf::Style::Default);
         auto initializer = std::make_unique<SFMLInitializer>(*window);
         auto renderer = std::make_unique<SFMLRenderer>(app, domain, logger, *initializer, *window);
         auto provider = std::make_unique<SFMLProvider>(app, *initializer, *window);
