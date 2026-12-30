@@ -45,7 +45,7 @@
 
 | SFML Graphical UI | Console UI |
 | :---: | :---: |
-| ![SFML Gameplay](screenshots/SFML.png) | ![Console Mode](screenshots/Console.png) |
+| ![SFML Gameplay](screenshots/SFML.PNG) | ![Console Mode](screenshots/Console.PNG) |
 
 ## 🏗️ Architecture & Engineering
 
